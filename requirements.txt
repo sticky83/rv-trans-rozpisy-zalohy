@@ -1,0 +1,9 @@
+discord.py>=2.1.0
+gspread
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
+aiohttp
+apscheduler
+pytz
+python-dateutil
